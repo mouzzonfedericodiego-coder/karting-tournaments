@@ -1,0 +1,73 @@
+.k-grid {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+}
+
+.k-track-blur {
+  position: absolute;
+  inset: -40%;
+  background:
+    conic-gradient(from 180deg, rgba(46,107,255,0.0), rgba(46,107,255,0.18), rgba(255,46,46,0.18), rgba(255,46,46,0.0));
+  filter: blur(48px);
+  transform: rotate(20deg);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.k-chrono {
+  font-family: var(--mono);
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(0,0,0,0.35);
+}
+
+.k-badge {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.05);
+}
+
+.k-neon { filter: var(--neon); }
+
+.k-input, .k-select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(0,0,0,0.35);
+  color: var(--text);
+  outline: none;
+}
+
+.k-input:focus, .k-select:focus {
+  border-color: rgba(46,107,255,0.45);
+  box-shadow: 0 0 0 3px rgba(46,107,255,0.12);
+}
+
+.k-btn {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,0.06);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.k-btn:hover { background: rgba(255,255,255,0.09); }
+
+.k-btn.primary {
+  border-color: rgba(255,46,46,0.28);
+  background: linear-gradient(90deg, rgba(255,46,46,0.18), rgba(46,107,255,0.16));
+  filter: var(--neon);
+}
